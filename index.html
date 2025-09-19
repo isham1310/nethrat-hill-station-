@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netarhat Trek</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .main-container {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 0 20px;
+        }
+        .bg-gradient-to-r {
+            background-image: linear-gradient(to right, var(--tw-gradient-stops));
+        }
+        .star-rating .star {
+            color: #ccc;
+            cursor: pointer;
+        }
+        .star-rating .star.filled {
+            color: #FFD700;
+        }
+        .loading-spinner {
+            border: 4px solid rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #3b82f6;
+            border-radius: 50%;
+            width: 3rem;
+            height: 3rem;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="bg-gray-200 text-gray-800">
+
+    <!-- Header Section -->
+    <header class="bg-white shadow-md rounded-xl mx-auto my-4 p-8 w-11/12 md:w-3/4 text-center">
+        <h1 class="text-3xl md:text-5xl font-extrabold text-gray-800 tracking-wide">Netarhat Hill Station - Queen of Chotanagpur</h1>
+        <nav class="mt-6">
+            <ul class="flex justify-center space-x-4 md:space-x-8 text-lg font-medium">
+                <li><a href="#about" class="hover:text-blue-600 transition duration-300">About</a></li>
+                <li><a href="#itinerary" class="hover:text-blue-600 transition duration-300">Itinerary</a></li>
+                <li><a href="#gallery" class="hover:text-blue-600 transition duration-300">Gallery</a></li>
+                <li><a href="#contact" class="hover:text-blue-600 transition duration-300">Contact</a></li>
+                <li><a href="#reviews" class="hover:text-blue-600 transition duration-300">Reviews</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="main-container">
+        
+        <!-- About Section -->
+        <section id="about" class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8 text-center">
+            <h2 class="text-2xl md:text-3xl font-bold mb-4 text-blue-600">About the Trek</h2>
+            <p class="text-lg text-gray-600 leading-relaxed">
+                Netarhat, often referred to as the "Queen of Chotanagpur," is a beautiful hill station located in the Latehar district of Jharkhand, India. Known for its lush green forests, stunning waterfalls, and breathtaking sunrise and sunset views, it's the perfect destination for nature lovers and adventurers.
+            </p>
+            <a href="#contact" class="mt-6 inline-block bg-orange-500 hover:bg-orange-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 ease-in-out shadow-lg">
+                Book Now
+            </a>
+        </section>
+        
+        <!-- Itinerary Section -->
+        <section id="itinerary" class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center text-blue-600">Itinerary</h2>
+            
+            <div class="mb-8">
+                <h3 class="text-xl font-semibold mb-3 text-gray-700 border-b pb-2">Day 1: Forest & Waterfalls</h3>
+                <div class="space-y-4 text-gray-600">
+                    <p><strong>Morning:</strong> Start with a light and refreshing trek through the Pine Forests. This will help you acclimate to the surroundings and enjoy the unique flora and fauna of Netarhat.</p>
+                    <p><strong>Afternoon:</strong> Head towards the Lower Ghaghri Waterfalls. The trek is relatively short but involves some downhill terrain. The trail is well-defined but can be slippery, especially after the monsoon.</p>
+                    <p><strong>Evening:</strong> After the trek, relax at your accommodation.</p>
+                </div>
+            </div>
+
+            <div>
+                <h3 class="text-xl font-semibold mb-3 text-gray-700 border-b pb-2">Day 2: The Majestic Falls</h3>
+                <div class="space-y-4 text-gray-600">
+                    <p><strong>Morning:</strong> Plan a day trip to Lodh Falls. This requires a vehicle to get close to the trekking starting point. The trek itself takes you into the forest to reach the base of the falls.</p>
+                    <p><strong>Afternoon:</strong> Spend time at the falls, taking in the magnificent view and the cool mist. Have a packed lunch amidst nature.</p>
+                    <p><strong>Late Afternoon:</strong> Begin the trek back to your vehicle and drive back to Netarhat, or continue your journey back to Ranchi.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center text-blue-600">Gallery</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="flex flex-col items-center">
+                    <img src="https://1.bp.blogspot.com/-oA4oKv79FtM/XBc6GyXCNFI/AAAAAAAAASc/46l-o9m2gcgvwdNOmW0WR4IqgJXkCjaEgCLcBGAs/s1600/IMG_20181124_165611.jpg" alt="Magnolia Sunset Point" class="w-full h-auto rounded-lg shadow-md mb-2">
+                    <span class="text-sm text-gray-600 text-center">Magnolia Sunset Point</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img src="https://media.tripinvites.com/places/netarhat/upper-ghaghri-waterfalls/upper-ghaghri-waterfalls-featured-750x500.jpg" alt="Upper Ghaghri Waterfalls" class="w-full h-auto rounded-lg shadow-md mb-2">
+                    <span class="text-sm text-gray-600 text-center">Upper Ghaghri Waterfalls</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img src="https://tse3.mm.bing.net/th/id/OIP.s_6QWkdumbaLwE01qBI32AHaEo?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Lodh Falls" class="w-full h-auto rounded-lg shadow-md mb-2">
+                    <span class="text-sm text-gray-600 text-center">Lodh Falls</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Contact Section -->
+        <section id="contact" class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center text-blue-600">Contact & Booking</h2>
+            
+            <div class="flex flex-col items-center mb-6 text-center space-y-2">
+                <p class="flex items-center space-x-2 text-gray-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C6.486 2 2 6.486 2 12s4.486 10 10 10 10-4.486 10-10S17.514 2 12 2zm3.707 14.293a.999.999 0 01-1.414 0l-1.586-1.586a1 1 0 010-1.414l2-2a1 1 0 011.414 0l1.586 1.586a1 1 0 010 1.414zM12 15a3 3 0 100-6 3 3 0 000 6z"/>
+                    </svg>
+                    <span>Phone: +91-9137545116</span>
+                </p>
+                <p class="flex items-center space-x-2 text-gray-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2a10 10 0 0110 10c0 5.514-4.486 10-10 10S2 17.514 2 12 6.486 2 12 2zm0 18c4.411 0 8-3.589 8-8s-3.589-8-8-8-8 3.589-8 8 3.589 8 8 8zm-1-8a1 1 0 11-2 0 1 1 0 012 0zm-4-4a1 1 0 11-2 0 1 1 0 012 0zm8 0a1 1 0 11-2 0 1 1 0 012 0zm-4 8a1 1 0 11-2 0 1 1 0 012 0zm-4-4a1 1 0 11-2 0 1 1 0 012 0zm8 0a1 1 0 11-2 0 1 1 0 012 0z"/>
+                    </svg>
+                    <span>Email: isham1310@gmail.com</span>
+                </p>
+                <p class="flex items-center space-x-2 text-gray-600">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-gray-500" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C7.589 2 4 5.589 4 10c0 5.488 8 12 8 12s8-6.512 8-12c0-4.411-3.589-8-8-8zm0 11a3 3 0 110-6 3 3 0 010 6z"/>
+                    </svg>
+                    <span>Pickup Location: Ranchi</span>
+                </p>
+            </div>
+
+            <div class="text-center mb-6">
+                <a href="https://wa.me/91911111111" target="_blank" rel="noopener" class="inline-block bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-lg transition duration-300 ease-in-out shadow-lg">
+                    Chat on WhatsApp
+                </a>
+            </div>
+
+            <div class="p-6 bg-gray-50 rounded-lg shadow-inner">
+                <h3 class="text-2xl font-semibold mb-4 text-center text-gray-700">Booking Form</h3>
+                <form class="space-y-4">
+                    <div>
+                        <input type="text" placeholder="Your Full Name" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <input type="email" placeholder="Your Email Address" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <input type="tel" placeholder="Your Phone Number" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    </div>
+                    <div>
+                        <label for="trek-date" class="block text-gray-700 font-medium mb-1">Trek Date</label>
+                        <select id="trek-date" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                            <option value="">Select Trek Date</option>
+                            <option value="27-28 July">27-28 July</option>
+                            <option value="3-4 August">3-4 August</option>
+                            <option value="custom">Custom Date</option>
+                        </select>
+                    </div>
+                    <div>
+                        <textarea rows="4" placeholder="Any special requests or questions?" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-orange-500 text-white font-bold py-3 px-4 rounded-lg hover:bg-orange-600 transition duration-300 ease-in-out shadow-md">
+                        Submit Booking
+                    </button>
+                </form>
+            </div>
+        </section>
+
+        <!-- Trekking Tips Section -->
+        <section class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center text-blue-600">Trekking Tips</h2>
+            <ul class="list-disc pl-6 space-y-3 text-gray-600 text-lg">
+                <li>When trekking in Netarhat, wear comfortable shoes and carry water.</li>
+                <li>Hire a local guide for safety and better navigation, especially for longer treks.</li>
+                <li>The best time is from October to March, as monsoon trails can be slippery.</li>
+                <li>Always stay on marked paths.</li>
+            </ul>
+        </section>
+
+        <!-- Customer Reviews Section -->
+        <section id="reviews" class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold mb-6 text-center text-blue-600">Customer Reviews</h2>
+            
+            <!-- Review Submission Form -->
+            <div class="mb-8 p-6 bg-gray-50 rounded-lg shadow-inner">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">Share Your Experience</h3>
+                <form id="review-form" class="space-y-4">
+                    <div>
+                        <label for="review-text" class="block text-gray-700 font-medium mb-1">Your Review</label>
+                        <textarea id="review-text" rows="4" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" placeholder="Write about your trip..." required></textarea>
+                    </div>
+                    <div>
+                        <label class="block text-gray-700 font-medium mb-1">Rate your experience</label>
+                        <div id="star-rating" class="star-rating text-2xl space-x-1">
+                            <span class="star" data-rating="1">&#9733;</span>
+                            <span class="star" data-rating="2">&#9733;</span>
+                            <span class="star" data-rating="3">&#9733;</span>
+                            <span class="star" data-rating="4">&#9733;</span>
+                            <span class="star" data-rating="5">&#9733;</span>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-blue-700 transition duration-300 ease-in-out shadow-md">
+                        Submit Review
+                    </button>
+                    <p id="user-id-display" class="text-xs text-gray-500 mt-2 text-center"></p>
+                </form>
+            </div>
+
+            <!-- Reviews Display -->
+            <div class="mt-8">
+                <h3 class="text-xl font-semibold mb-4 text-gray-700">What Others Are Saying</h3>
+                <div id="reviews-container" class="space-y-6">
+                    <!-- Reviews will be loaded here dynamically -->
+                    <div id="loading-indicator" class="flex justify-center items-center py-8">
+                        <div class="loading-spinner"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="text-center p-6 text-gray-500">
+        <p class="text-sm">&copy; 2025 Netarhat Trek Adventures. All rights reserved.</p>
+    </footer>
+
+    <!-- JavaScript for Firebase and Dynamic Content -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, onSnapshot, query, orderBy, serverTimestamp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // Check for required global variables and initialize
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+        const firebaseConfig = typeof __firebase_config !== 'undefined' ? JSON.parse(__firebase_config) : null;
+        const initialAuthToken = typeof __initial_auth_token !== 'undefined' ? __initial_auth_token : null;
+
+        let db, auth, userId;
+
+        // Message box function
+        const showMessage = (message, isError = false) => {
+            const container = document.body;
+            let messageBox = document.getElementById('message-box');
+            if (!messageBox) {
+                messageBox = document.createElement('div');
+                messageBox.id = 'message-box';
+                messageBox.className = `fixed top-4 right-4 p-4 rounded-lg shadow-xl text-white transition-transform transform duration-500 ease-in-out z-50`;
+                container.appendChild(messageBox);
+            }
+
+            messageBox.textContent = message;
+            messageBox.className = `fixed top-4 right-4 p-4 rounded-lg shadow-xl text-white transition-transform transform duration-500 ease-in-out z-50 ${isError ? 'bg-red-500' : 'bg-green-500'}`;
+            messageBox.style.transform = 'translateY(0)';
+
+            setTimeout(() => {
+                messageBox.style.transform = 'translateY(-100px)';
+            }, 3000);
+        };
+
+        const initFirebase = async () => {
+            try {
+                if (!firebaseConfig) {
+                    console.error("Firebase config is not available.");
+                    showMessage("Firebase is not configured. Reviews will not be saved.", true);
+                    return;
+                }
+                const app = initializeApp(firebaseConfig);
+                db = getFirestore(app);
+                auth = getAuth(app);
+                setLogLevel('debug');
+                
+                // Sign in the user with the custom token or anonymously
+                if (initialAuthToken) {
+                    await signInWithCustomToken(auth, initialAuthToken);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                onAuthStateChanged(auth, user => {
+                    if (user) {
+                        userId = user.uid;
+                        console.log("User signed in with UID:", userId);
+                        document.getElementById('user-id-display').textContent = `Your User ID: ${userId}`;
+                        setupRealtimeReviews();
+                    } else {
+                        console.log("User is signed out.");
+                        // Handle the case where the user is signed out
+                    }
+                });
+
+            } catch (error) {
+                console.error("Firebase initialization or authentication failed:", error);
+                showMessage("Failed to initialize the app. Please try again later.", true);
+            }
+        };
+
+        let selectedRating = 0;
+
+        document.getElementById('star-rating').addEventListener('click', (e) => {
+            const star = e.target;
+            if (star.classList.contains('star')) {
+                const rating = parseInt(star.dataset.rating);
+                selectedRating = rating;
+                const stars = star.parentNode.querySelectorAll('.star');
+                stars.forEach((s) => {
+                    s.classList.toggle('filled', parseInt(s.dataset.rating) <= rating);
+                });
+            }
+        });
+
+        document.getElementById('review-form').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            if (!db || !userId) {
+                showMessage("Database not ready. Please wait a moment.", true);
+                return;
+            }
+
+            const reviewText = document.getElementById('review-text').value;
+            if (!reviewText || selectedRating === 0) {
+                showMessage("Please provide a review and a rating.", true);
+                return;
+            }
+
+            try {
+                const reviewsCollectionRef = collection(db, `/artifacts/${appId}/public/data/reviews`);
+                await addDoc(reviewsCollectionRef, {
+                    reviewText: reviewText,
+                    rating: selectedRating,
+                    userId: userId,
+                    timestamp: serverTimestamp()
+                });
+
+                document.getElementById('review-text').value = '';
+                selectedRating = 0;
+                document.querySelectorAll('#star-rating .star').forEach(star => star.classList.remove('filled'));
+
+                showMessage("Review submitted successfully!");
+
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                showMessage("Failed to submit review. Please try again.", true);
+            }
+        });
+
+        const setupRealtimeReviews = () => {
+            const reviewsContainer = document.getElementById('reviews-container');
+            const loadingIndicator = document.getElementById('loading-indicator');
+            const reviewsCollectionRef = collection(db, `/artifacts/${appId}/public/data/reviews`);
+            const reviewsQuery = query(reviewsCollectionRef, orderBy("timestamp", "desc"));
+            
+            onSnapshot(reviewsQuery, (snapshot) => {
+                loadingIndicator.style.display = 'none'; // Hide loading indicator
+                reviewsContainer.innerHTML = '';
+                if (snapshot.empty) {
+                    reviewsContainer.innerHTML = '<p class="text-center text-gray-500">No reviews yet. Be the first to share your experience!</p>';
+                    return;
+                }
+                
+                snapshot.forEach((doc) => {
+                    const review = doc.data();
+                    const reviewElement = document.createElement('div');
+                    reviewElement.className = 'bg-white p-6 rounded-lg shadow-md';
+                    
+                    const starsHtml = Array(5).fill().map((_, i) =>
+                        `<span class="text-xl ${i < review.rating ? 'text-yellow-400' : 'text-gray-300'}">&#9733;</span>`
+                    ).join('');
+
+                    const reviewDate = review.timestamp ? new Date(review.timestamp.seconds * 1000).toLocaleDateString() : 'N/A';
+
+                    reviewElement.innerHTML = `
+                        <div class="flex items-center mb-2">
+                            <span class="font-semibold text-lg mr-2">User:</span>
+                            <span class="text-blue-600 font-mono text-sm break-all">${review.userId}</span>
+                        </div>
+                        <div class="mb-2">${starsHtml}</div>
+                        <p class="text-gray-700 leading-relaxed italic">"${review.reviewText}"</p>
+                        <p class="text-sm text-gray-500 mt-2 text-right">Reviewed on: ${reviewDate}</p>
+                    `;
+                    reviewsContainer.appendChild(reviewElement);
+                });
+            });
+        };
+
+        window.onload = () => {
+            initFirebase();
+        };
+
+    </script>
+</body>
+</html>
